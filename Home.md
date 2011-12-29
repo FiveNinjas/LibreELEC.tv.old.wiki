@@ -1,3 +1,3 @@
 **Welcome to the OpenELEC wiki!**
 
-* [test](test)
+* [test](wiki/test)
