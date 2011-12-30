@@ -9,4 +9,5 @@ Now we need to clone the current git, and we will use the master.
 blabla
 
 *MAKE SURE YOU ARE NOT LOGGED IN AS ROOT*
-bq. And how does this stupid quote thingbq.  look?
+Quotebox broken.
+horisontal ruler broken.
