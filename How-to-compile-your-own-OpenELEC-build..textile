@@ -1,0 +1,12 @@
+Genuine smalltalk crap
+
+<pre><code>sudo apt-get install git</code></pre>
+Then go to your Documents map, or wherever you want to do the compiling. This requires about xxGB if you only compile one build.
+<pre><code>cd Documents</code></pre>
+Now we need to clone the current git, and we will use the master.
+<pre><code>git clone https://github.com:OpenELEC/OpenELEC.tv.git</code></pre>
+
+blabla
+
+*MAKE SURE YOU ARE NOT LOGGED IN AS ROOT*
+bq. And how does this stupid quote thingbq.  look?
