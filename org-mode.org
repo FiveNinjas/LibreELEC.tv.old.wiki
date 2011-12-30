@@ -1,5 +1,5 @@
 Genuine smalltalk crap
-==
+
 =sudo apt-get install git=
 Then go to your Documents map, or wherever you want to do the compiling. This requires about xxGB if you only compile one build.
 =cd Documents=
