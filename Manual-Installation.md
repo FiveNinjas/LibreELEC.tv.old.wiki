@@ -1,4 +1,5 @@
 First off all boot your Linux System or download and boot [Ubuntu Live CD](http://www.ubuntu.com/download/ubuntu/download).
+
 If u use a live cd, remember to enable the needed [universe](https://help.ubuntu.com/community/Repositories/Ubuntu#Ubuntu_Software_Tab) repository for the extlinux installation.
 
 Locate the device (SD,CF,SSD or HDD) to use.
