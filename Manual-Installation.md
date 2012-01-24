@@ -13,6 +13,7 @@ In my case **/dev/sdb**.
 ### Now create the needed partitions (1 - System 200MB | 2 - Storage reminding free space)
 
 If you have a small disk and problems with the alignment of partitions refer to this [thread.](http://www.ocztechnologyforum.com/forum/showthread.php?77769-A-Simple-How-To-on-Partitioning-and-Alignment-on-GNU-Linux-using-fdisk)
+
 Or use Gparted and set the partition size option to cluster.
 
 `sudo fdisk /dev/sdb`
