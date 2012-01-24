@@ -3,7 +3,7 @@ First off all boot your Linux System or download and boot [Ubuntu Live CD](http:
 If u use a live cd, remember to enable the needed [universe](https://help.ubuntu.com/community/Repositories/Ubuntu###Ubuntu_Software_Tab) repository for the extlinux installation.
 
 
-* ### Locate the device (SD,CF,SSD or HDD) to use.
+### Locate the device (SD,CF,SSD or HDD) to use.
 
 In my case **/dev/sdb**.
 
