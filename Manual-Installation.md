@@ -129,7 +129,7 @@ Or use Gparted and set the partition size option to cluster.
 
 And paste the following lines.
 
-In case of problems with the Partition Labels use **APPEND boot=/dev/sdb1 disk=/dev/sdb2 quiet**
+In case of problems with the Partition Labels use 'APPEND boot=/dev/sdb1 disk=/dev/sdb2 quiet'
 
 
 `DEFAULT linux`
