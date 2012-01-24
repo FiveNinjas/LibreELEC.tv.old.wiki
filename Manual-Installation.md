@@ -54,11 +54,11 @@ Or use Gparted and set the partition size option to cluster.
 
 ### Now you have 2 linux partitions like this.
 
-`  Device  boot.     Start        End      Blocks   Id  System`
+  Device  boot.     Start        End      Blocks   Id  System
 
-`/dev/sdb1   *           2         261      248976+  83  Linux`
+/dev/sdb1   *           2         261      248976+  83  Linux
 
-`/dev/sdb2             261        1021      730991+  83  Linux`
+/dev/sdb2             261        1021      730991+  83  Linux
 
 
 ### Create filesystem on partitions.
