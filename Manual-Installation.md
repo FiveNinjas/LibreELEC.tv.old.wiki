@@ -143,7 +143,7 @@ In case of problems with the Partition Labels use **APPEND boot=/dev/sdb1 disk=/
 ` APPEND boot=LABEL=System disk=LABEL=Storage quiet`
 
 
-### Now copy the KERNEL & SYSTEM file from the OpenElec.tar.gz/target/### folder to the System partition.
+### Now copy the KERNEL & SYSTEM file from the OpenElec.tar.gz/target/* folder to the System partition.
 
 `sudo cp ./OpenELEC.tv/target/KERNEL /media/System/`
 
