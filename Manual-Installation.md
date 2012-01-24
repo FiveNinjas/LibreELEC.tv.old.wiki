@@ -56,7 +56,7 @@ Or use Gparted and set the partition size option to cluster.
 
 ...Device...boot.....Start........End......Blocks...Id..System
 
-/dev/sdb1....*.........2..........261.......48976+..83..Linux
+/dev/sdb1....*............2..........261.......48976+..83..Linux
 
 /dev/sdb2.............261........1021......730991+..83..Linux
 
