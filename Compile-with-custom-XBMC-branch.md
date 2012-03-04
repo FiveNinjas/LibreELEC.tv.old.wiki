@@ -16,9 +16,9 @@ Save and run the script:
 
 This will create two tarballs:
 
-`xbmc-pvr-5481657.tar.xz
+> xbmc-pvr-5481657.tar.xz
 
-xbmc-pvr-theme-Confluence-5481657.tar.xz`
+> xbmc-pvr-theme-Confluence-5481657.tar.xz
 
 Now you have to put these on a webserver, so you can wget them later.
 
