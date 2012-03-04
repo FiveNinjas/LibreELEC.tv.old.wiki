@@ -34,7 +34,7 @@ cd ..`
 
 The part you need to edit is package version, and package url. Something like this:
 
-> PKG_VERSION="5481657"
+> PKG_VERSION="**5481657**"
 
 > PKG_REV="1"
 
@@ -44,7 +44,7 @@ The part you need to edit is package version, and package url. Something like th
 
 > PKG_SITE="http://www.xbmc.org"
 
-> PKG_URL="http://81.166.34.221/openelec/$PKG_NAME-$PKG_VERSION.tar.xz"
+> PKG_URL="**http://81.166.34.221/openelec/**$PKG_NAME-$PKG_VERSION.tar.xz"
 
 
 Now you need to rename the patches.
