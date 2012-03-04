@@ -8,7 +8,7 @@ Now you need to pull the branch you want to test into a tarball:
 
 Edit line 23 to the repo you want to use.
 
-`GIT_REPO="-b vdpau git://github.com/FernetMenta/xbmc.git"`
+> GIT_REPO="-b vdpau git://github.com/FernetMenta/xbmc.git"
 
 Save and run the script:
 
@@ -24,36 +24,36 @@ Now you have to put these on a webserver, so you can wget them later.
 
 Then edit the **meta** files for both xbmc-pvr and xbmc-pvr-theme-Confluence:
 
-`cd ..
+`cd ..`
 
-cd ..
+cd ..`
 
-nano packages/mediacenter/xbmc-pvr/meta
+`nano packages/mediacenter/xbmc-pvr/meta`
 
-nano packages/mediacenter/xbmc-pvr-theme-Confluence/meta`
+`nano packages/mediacenter/xbmc-pvr-theme-Confluence/meta`
 
 The part you need to edit is package version, and package url. Something like this:
 
-`PKG_VERSION="5481657"
+> PKG_VERSION="5481657"
 
-PKG_REV="1"
+> PKG_REV="1"
 
-PKG_ARCH="any"
+> PKG_ARCH="any"
 
-PKG_LICENSE="GPL"
+> PKG_LICENSE="GPL"
 
-PKG_SITE="http://www.xbmc.org"
+> PKG_SITE="http://www.xbmc.org"
 
-PKG_URL="http://81.166.34.221/openelec/$PKG_NAME-$PKG_VERSION.tar.xz"`
+> PKG_URL="http://81.166.34.221/openelec/$PKG_NAME-$PKG_VERSION.tar.xz"
 
 
 Now you need to rename the patches.
 
-`cd packages/mediacenter/xbmc-pvr/patches/
+`cd packages/mediacenter/xbmc-pvr/patches/`
 
-ls
+`ls`
 
-./rename.sh <insertoldversionhere> 5481657`
+`./rename.sh <insertoldversionhere> 5481657`
 
 Now you are ready to try to build. Go back to "sometest" and build with pvr:
 
