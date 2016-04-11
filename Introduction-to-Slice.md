@@ -2,7 +2,7 @@ Welcome to the SLICE community. This How-To Wiki is a user-written, unofficial u
 
 Although most solutions listed here have been tested and are working at the time of writing, the authors of this Slice How-To Wiki accept no responsibility for any issues that may result. Please read the guides carefully and use them at your own risk. 
 
-SLICE is 'the user-friendly media player with internal storage and a Raspberry Pi heart.' [3] It is designed and produced by five media and Raspberry Pi experts based in Sheffield, UK. Their company is called FiveNinjas [4], and SLICE was developed out of a successful Kickstarter campaign in the autumn of 2014. The first Slices were made available to early backers in March 2015. 
+SLICE is 'the user-friendly media player with internal storage and a Raspberry Pi heart.' [3] It is designed and produced by five media and Raspberry Pi experts based in Sheffield, UK. Their company is called FiveNinjas [http://www.fiveninjas.com], and SLICE was developed out of a successful Kickstarter campaign in the autumn of 2014. The first Slices were made available to early backers in March 2015. 
 
 SLICE consists of a Raspberry Pi Compute module [5] installed into a purpose-built motherboard. The technical specs are as follows [6]:
  
