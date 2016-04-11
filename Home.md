@@ -1,4 +1,4 @@
-**Welcome to the OpenELEC wiki!**
+**Welcome to the Slice/OpenELEC wiki!**
 
 * [Introduction to Slice](wiki/Introduction to Slice)
 * [(Slice) prep and install](wiki/(Slice) prep and install)
