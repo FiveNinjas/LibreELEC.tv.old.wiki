@@ -71,6 +71,7 @@ You will see an 'Are you sure?' window
 
 Select [Partition] 
 
+
 #### How to install a hard drive into Slice
 
 To install the hard drive into Slice, do the following - you will need an Allen key (supplied) and a Phillips screwdriver (not supplied). 
@@ -95,6 +96,7 @@ Insert the supplied Wifi and RF dongles into the USB ports. Connect an HDMI cabl
 
 NOTE: total time for boot is approx 50 seconds so be patient! Let Slice go all the way through its routine. You will then be presented with a first-time setup page. Follow the on-screen instructions. 
 
+
 #### Remote control functions
 
 NOTE - the remote is already set up for use and thus does NOT require codematching. 
@@ -109,6 +111,7 @@ Top right – "Ninja" button (in Kodi it’s the ‘context’ button) to bring 
 
 All other buttons are self-explanatory, but note that the Navigate Left and Right buttons are used within Slice libraries to bring up extra functions (Left) and quick scroll by page (Right) 
  
+
 #### How to set the date and time
 
 Go to: Setup -> XBMC Settings -> Appearance -> International 
@@ -136,6 +139,7 @@ Right arrow to highlight your WiFi connection
 Select <Connect> 
 
 Enter your WiFi password. 
+
 
 #### How to name your media files
 
