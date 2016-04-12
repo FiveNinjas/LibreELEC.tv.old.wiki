@@ -122,7 +122,8 @@ To check that the remote will work with Slice:
 
 SSH into Slice (info here:) [7] 
 
-Type 
+Type
+ 
 `killall lircd`
  
 `mode2 -d /dev/lirc0`
