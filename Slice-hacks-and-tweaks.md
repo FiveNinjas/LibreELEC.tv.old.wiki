@@ -123,9 +123,9 @@ To check that the remote will work with Slice:
 SSH into Slice (info here:) [7] 
 
 Type 
- killall lircd
+`killall lircd`
  
- mode2 -d /dev/lirc0
+`mode2 -d /dev/lirc0`
 
 Start pressing random buttons on the remote. 
 
@@ -142,9 +142,9 @@ Check line-of-sight between Slice and the remote - is there a big stuffed animal
 **Key recording** 
 
 Type 
- killall lircd
+ `killall lircd`
  
- irrecord .config/lircd.conf
+ `irrecord .config/lircd.conf`
 
 The [irrecord] program asks the user to begin hitting keys in an attempt to learn. If successful, the user will then be prompted to map out each key press - the list of available key commands is here [8]. 
 
@@ -194,15 +194,15 @@ OPTIONAL - if the procedure shown above does not trigger the correct Kodi action
 
 SSH [9] into Slice and type: 
 
- cd /usr/share/kodi/system
+`cd /usr/share/kodi/system`
 
- cp lircmap.xml /storage/.kodi/userdata
+`cp lircmap.xml /storage/.kodi/userdata`
 
- cd keymaps
+`cd keymaps`
 
- cp remote.xml /storage/.kodi/userdata/keymaps
+`cp remote.xml /storage/.kodi/userdata/keymaps`
 
- cd /storage/.kodi/userdata
+`cd /storage/.kodi/userdata`
 
 NOTE - [cd] to [change directory] and [cp] for [copy]. 
 
@@ -212,11 +212,11 @@ Scroll down to the devinput section ([remote device="devinput"])
 
 Find the list of [title]. . . [/title] entries and add the lines: 
 
-[title]KEY_C[/title].
+`[title]KEY_C[/title].`
 
-[enter]KEY_TAB[/enter]
+`[enter]KEY_TAB[/enter]`
 
-Comment out the other [title]. . . [/title] entries (this may not be necessary) 
+`Comment out the other [title]. . . [/title] entries` (this may not be necessary) 
 
 Save the file. 
 
