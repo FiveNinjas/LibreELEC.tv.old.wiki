@@ -110,7 +110,7 @@ The hdparm command does not work with all drives. It has been tested to work on 
 
 #### How to configure an IR remote to control Slice
 
-(thanks to forum member tsonix for his work on this, and to Bleep for additional info) 
+_(thanks to forum member tsonix for his work on this, and to Bleep for additional info)_ 
 
 As stated elsewhere in the wiki [6] the remote included with slice is RF rather than the more usual IR (infrared) model. However, Slice also includes an IR sensor, enabling almost any IR remote to be configured for use. 
 
