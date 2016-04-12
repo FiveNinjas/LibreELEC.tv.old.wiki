@@ -19,7 +19,7 @@ IMPORTANT - backup your libraries and settings first!
 
 IMPORTANT - At the NOOBS recovery screen, if you see: 
 
-WTF -  Where's the other installations?
+[WTF -  Where's the other installations?]
 
 Then you need to update Slice's NOOBS: see NOOBS (New Out Of The Box Software) update procedure below. After the update, the 'WTF' line will disappear and the Nightly and Bloody builds will be available. 
 
