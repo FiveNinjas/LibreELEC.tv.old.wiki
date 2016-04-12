@@ -123,6 +123,7 @@ To check that the remote will work with Slice:
 SSH into Slice (info here:) [7] 
 
 Type
+
  
 `killall lircd`
  
