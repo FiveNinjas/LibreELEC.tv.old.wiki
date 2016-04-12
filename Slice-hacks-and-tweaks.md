@@ -99,11 +99,11 @@ For Windows users, WinSCP [5] is strongly recommended for its ease of use.
 
 In WinSCP or an SSH terminal, type (NOTE the dot which indicates a hidden folder): 
 
-/storage/.config/autostart.sh
+`/storage/.config/autostart.sh`
 
 In a text editor, open autostart.sh and insert the following line: 
 
-hdparm -S24 /dev/sda
+`hdparm -S24 /dev/sda`
 
 This command involves using a multiplier of 5, ie. 24*5 = 120 seconds - the time can thus be adjusted to any figure. NOTE - some warn against making the time too short, as this may affect the life of the drive. 
 The hdparm command does not work with all drives. It has been tested to work on the 1TB drive supplied in certain Slice models. 
