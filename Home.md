@@ -6,5 +6,6 @@
 * [Slice video and audio setup](wiki/Slice video and audio setup)
 * [Slice hacks and tweaks](wiki/Slice hacks and tweaks)
 * [Setting up Slice media libraries](wiki/Setting up Slice media libraries)
+* [Installing addons and skins for Slice](wiki/Installing addons and skins for Slice)
 * [Manual Installation of OS](wiki/Manual Installation of OS)
 * [How to compile with custom XBMC branch](wiki/How to compile-with-custom-XBMC-branch)
