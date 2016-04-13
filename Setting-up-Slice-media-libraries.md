@@ -163,7 +163,7 @@ Complicated/comprehensive NFO example:
 
    `</movie>`
   
-NOTE that the Slice path to the hard drive is: /var/media/[name of the hard drive]/Movies - the use of 'Slice-HD' is an example. 
+NOTE that the Slice path to the hard drive is: /var/media/(name of the hard drive)/Movies - the use of 'Slice-HD' is an example. 
 
 #### How to manage and tag music files
 
