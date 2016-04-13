@@ -18,7 +18,7 @@ The question above re fonts refers. Go to Hacks and tweaks#How to change Slice's
 
 #### Hardware
 
-**Now that the Raspberry Pi 2 is out [1] when will a Compute Module 2 be available, and will it be compatible with my Slice? **
+**Now that the Raspberry Pi 2 is out [1] when will a Compute Module 2 be available, and will it be compatible with my Slice?**
 
 The Compute Module 2 is slated to be available 'before the end of 2015', and yes, FiveNinjas plan to sell a compatible version which can just be slotted into your Slice. 
 
