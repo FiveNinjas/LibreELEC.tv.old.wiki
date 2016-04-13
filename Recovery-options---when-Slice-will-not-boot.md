@@ -174,4 +174,5 @@ ALWAYS 'safely eject' the drive after using in Windows;
 ALWAYS [power down] the Slice before removing the PSU. 
 
 **If the above does not work**
+
 Repartition and reformat the drive using NTFS (if Windows). See here [2] for instructions. 
