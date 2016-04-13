@@ -40,16 +40,15 @@ At [recovery login:] type
 
 `Press [Enter] `
 
-`At [Password] type `
+At [Password] type
 
 `raspberry`
 
-`Press [Enter] `
+Press [Enter]`
 
-`Type `
+Type 
 
 `cd /settings`
-
 
 Press [Enter]
 
@@ -57,9 +56,9 @@ Type (NOTE that each item is preceded with a fullstop/period):
 
 `rm -rf .cache .config .kodi`
 
-`Press [Enter] `
+Press [Enter]
 
-`Type `
+Type
 
 `sync`
 
