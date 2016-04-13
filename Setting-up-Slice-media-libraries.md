@@ -233,12 +233,19 @@ Copy the following into Notepad or equivalent text editor:
 
 
 `<advancedsettings>`
+
 `<pathsubstitution>`
+
 `<substitute>`
+
 `<from>C:\Users\(User Name)\Music\</from>`
+
 `<to>/var/media/(Slice Drive Name)/Music/</to>`
+
 `</substitute>`
+
 `</pathsubstitution>`
+
 `</advancedsettings>`
 
 Save the file with the EXACT name ‘advancedsettings.xml’ (without quotes) in the [userdata] folder on your Slice. Kodi reads this file on bootup [6] and will then find the corrected path in your playlist. 
