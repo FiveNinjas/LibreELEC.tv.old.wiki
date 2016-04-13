@@ -9,5 +9,6 @@
 * [Installing addons and skins for Slice](wiki/Installing addons and skins for Slice)
 * [Recovery options - when Slice will not boot](wiki/Recovery options - when Slice will not boot)
 * [Slice downloads and further info](wiki/Downloads and further info)
+* [Slice troubleshooting and FAQ](wiki/Troubleshooting and FAQ)
 * [Manual Installation of OS](wiki/Manual Installation of OS)
 * [How to compile with custom XBMC branch](wiki/How to compile-with-custom-XBMC-branch)
