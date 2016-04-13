@@ -40,6 +40,7 @@ The bug tracker for Slice development.
 **The Slice Kickstarter Campaign** [10] 
 
 Where it all began... 
+
 **FiveNinjas** [11] 
 
 The developers' website, includes a Slice shop. 
