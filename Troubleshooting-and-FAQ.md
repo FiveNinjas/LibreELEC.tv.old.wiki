@@ -93,8 +93,11 @@ If the issue persists, update to a build after mid-August 2015. See here [3] for
 If it still (!) persists, SSH [4] into Slice and access the file named 'autostart.sh'. This is located in the /storage/.config folder (note the dot). 
 
 Delete the following lines: 
+
 `!/bin/bash`
+
 `echo pcf8523 0x68 ] /sys/class/i2c-dev/i2c-0/device/new_device`
+
 `hwclock -s`
 
 Reboot Slice. 
