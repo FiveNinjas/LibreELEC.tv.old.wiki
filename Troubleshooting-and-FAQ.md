@@ -78,7 +78,7 @@ Select [Audio output device]
 
 Ensure that [Pi audio] is NOT selected. [Pi HDMI] and [ALSA] are the only valid options for Slice. 
 
-**The clock date and/or time are not set correctly, and keep drifting** 
+**The clock date and/or time are not set correctly, and keeps drifting** 
 
 First ensure that the region settings are correct here: 
 
