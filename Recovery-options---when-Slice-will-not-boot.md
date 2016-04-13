@@ -38,7 +38,7 @@ At [recovery login:] type
 
 `root`
 
-`Press [Enter] `
+Press [Enter]
 
 At [Password] type
 
