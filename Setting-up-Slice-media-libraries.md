@@ -57,61 +57,112 @@ To create the NFO file, copy, paste and edit the desired information into a text
 **Basic NFO example**
 
    `<movie>`
+
+
        `<id>-1</id>`
+
        `<title>Some title</title>`
+
        `<originaltitle>Some title just in case - you most likely don't need this either</originaltitle>`
+
        `<sorttitle>It will sort by this title if you include it</sorttitle>`
+
        `<genre>HomeMovies</genre>`
+
    `</movie>`
 
 Complicated/comprehensive NFO example:
 
    `<movie> `
-       `<id>-1</id>`
+ 
+      `<id>-1</id>`
+
        `<title>name of film</title>`
+
        `<originaltitle>name of film</originaltitle>`
+
        `<sorttitle>name of film</sorttitle>`
+
        `<set>name of collection</set>`
+
+
        `<rating>6.100000</rating>`
+
        `<year>2008</year>`
-       `<top250>0</top250>`
+ 
+      `<top250>0</top250>`
+
        `<votes>50</votes>`
+
        `<outline>A short synopsis of the film.</outline>`
+
        `<plot>A longer description</plot>`
+
        `<tagline></tagline>`
+
        `<runtime>90</runtime> //runtime in minutes`
+
        `<thumb>/var/media/Slice-HD/Movies/artwork.jpg</thumb>`
+
        `<mpaa>Not available</mpaa>`
+
        `<playcount>0</playcount>`
+
        `<id>tt0432337</id>`
+
        `<filenameandpath>/var/media/Slice-HD/Movies/file name of film.mkv</filenameandpath>`
+
        `<trailer></trailer>`
+
        `<genre></genre>`
+
        `<credits></credits>`
+
        `<director>name</director>`
+
        `<actor>`
+
            `<name>John Smith</name>`
+
            `<role>Himself</role>`
+
        `</actor>`
+
        `<actor>`
+
+
            `<name></name>`
-           `<role></role>`
+   
+        `<role></role>`
+
        `</actor>`
+
        `<actor>`
+
            `<name></name>`
+
            `<role></role>`
+
        `</actor>`
+
        `<actor>`
+
            `<name></name>`
+
            `<role></role>`
+
        `</actor>`
+
        `<actor>`
+
            `<name></name>`
+
            `<role></role>`
+
        `</actor>`
+
    `</movie>`
   
-
 NOTE that the Slice path to the hard drive is: /var/media/[name of the hard drive]/Movies - the use of 'Slice-HD' is an example. 
 
 #### How to manage and tag music files
