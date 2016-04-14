@@ -166,7 +166,7 @@ A Fish Called Wanda (1988)
 
 **3D Movies**
 
-To name and organise 3D movies, click [here](wiki/Slice video and audio setup) 
+To name and organise 3D movies, click [here](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Slice%20video%20and%20audio%20setup) 
 
 **TV Shows**
 
