@@ -2,11 +2,11 @@
 
 The FiveNinjas have evolved three types of 'build'. These contain all the software (OS) needed to run Slice, including the latest stable builds of OpenELEC and Kodi: 
 
-Stable - a fully-tested build. (As of 18/10/15, contains OpenELEC 6.0 and Kodi 15.2 Isengard). 
+_Stable_ - a fully-tested build. (As of 18/10/15, contains OpenELEC 6.0 and Kodi 15.2 Isengard). 
 
-Nightly - a build containing new functionality and/or updates that is being tested - similar to Beta software. 
+_Nightly_ - a build containing new functionality and/or updates that is being tested - similar to Beta software. 
 
-Bloody - a newer build which may be unstable and therefore should only be installed by Kodi 'power users' - similar to Alpha. 
+_Bloody_ - a newer build which may be unstable and therefore should only be installed by Kodi 'power users' - similar to Alpha. 
 
 NOTE - a log of changes/additions to the Stable build is available [here.](https://github.com/FiveNinjas/OpenELEC.tv/wiki/SliceOS%20%28unofficial%29%20changelog) 
 
