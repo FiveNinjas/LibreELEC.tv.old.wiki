@@ -158,7 +158,7 @@ No other connection settings need to be adjusted.
 
 **Android** _(Thanks to forum members Ian and downinm33)_ 
 
-Kore is the official app that lets the user control Kodi from an Android device. It is available for download here: [5] 
+Kore is the official app that lets the user control Kodi from an Android device. It is available for download [here.](https://play.google.com/store/apps/details?id=org.xbmc.kore)
 
 #### Using SSH (Secure Shell)
 
@@ -174,9 +174,9 @@ You will need to know the IP address (example 192.168.1.54) of your Slice from S
 
 **Windows**
 
-The most popular SSH software for Windows is a command-line client called PuTTY, available free-of-charge here [6]. 
+The most popular SSH software for Windows is a command-line client called PuTTY, available free-of-charge [here.](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) 
 
-The author also recommends a user-friendly Explorer-type program called WinSCP which is freely available here [7] 
+The author also recommends a user-friendly Explorer-type program called WinSCP which is freely available [here.](https://winscp.net/eng/download.php) 
 
 In both cases the user simply needs to enter the IP address of their Slice, followed by: 
 
@@ -219,8 +219,6 @@ Select [Kodi (Slice)]
 This function has a number of limitations: AirPlay allows output to one device only at a time; it only works one way, ie. from iOS to Slice; and (as far as the original author is aware) there is no Refresh function – this means that after the first access of the Slice music library, any subsequent additions will not be picked up by the iOS device. 
 
 #### How to play Slice and/or server media on iPhone or iPad
-By far the easiest and most effective way of watching media on an iOS device is to install Infuse.[8] It plays almost any format, supports AC3 and DTS sound, and is also compatible with AirPlay. Although it is notionally free, the ability to play AC3 and DTS movies is a premium upgrade with a cost. 
-
-Details and how to download can be found here: [9] 
+By far the easiest and most effective way of watching media on an iOS device is to install [Infuse.](https://firecore.com/infuse) It plays almost any format, supports AC3 and DTS sound, and is also compatible with AirPlay. Although it is notionally free, the ability to play AC3 and DTS movies is a premium upgrade with a cost. 
 
 _(Thanks to forum member AndyS)_ 
