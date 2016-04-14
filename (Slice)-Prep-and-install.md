@@ -170,7 +170,7 @@ To name and organise 3D movies, click [here](https://github.com/FiveNinjas/OpenE
 
 **TV Shows**
 
-The Ninjas recommend the following folder structure: [3]: 
+The Ninjas recommend the following folder [structure:](http://forums.fiveninjas.com/t/tv-show-identifications-resolved/347)  
 
 /TV Shows/Better Call Saul/Season 1/S01E01 <title of episode>
 
@@ -179,4 +179,4 @@ Mini-series (such as Band of Brothers) should be organised in the same way, crea
 
 **Music** 
 
-Correct naming of music folders and files is less important because songs are 'tagged' instead. For more information, go to Setting up media libraries#How to manage and tag music files 
+Correct naming of music folders and files is less important because songs are 'tagged' instead. For more information, go to the [Setting up libraries page](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Setting%20up%20Slice%20media%20libraries)
