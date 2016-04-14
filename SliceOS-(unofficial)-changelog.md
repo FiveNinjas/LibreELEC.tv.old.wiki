@@ -24,7 +24,7 @@ Now using Kodi 15.2 Isengard and OpenELEC 6.0.
 
 _Patches:_
 
-1.For CS4265 driver (the Cirrus DAC audio chip) to remove input definition which clashes with S/PDIF control.
+1. For CS4265 driver (the Cirrus DAC audio chip) to remove input definition which clashes with S/PDIF control.
 
 2. exFAT drivers patched to 1.2.2 to include fix for more reliable filesystems.
 
