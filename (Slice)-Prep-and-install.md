@@ -124,7 +124,7 @@ Timezone country - set as appropriate.
 
 If the date and/or time keep 'drifting':
  
-**Time Server **
+**Time Server**
 
 A Time Server can be added as follows: 
 
@@ -166,7 +166,7 @@ A Fish Called Wanda (1988)
 
 **3D Movies**
 
-To name and organise 3D movies, click here [2] 
+To name and organise 3D movies, click [here](wiki/Slice video and audio setup) 
 
 **TV Shows**
 
