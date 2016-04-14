@@ -4,7 +4,7 @@ Although most solutions listed here have been tested and are working at the time
 
 SLICE is 'the user-friendly media player with internal storage and a Raspberry Pi heart.' [[Kickstarter page](https://www.kickstarter.com/projects/fiveninjas/slice-a-media-player-and-more)] It is designed and produced by five media and Raspberry Pi experts based in Sheffield, UK. Their company is called FiveNinjas [[website](http://www.fiveninjas.com)], and SLICE was developed out of a successful Kickstarter campaign in the autumn of 2014. The first Slices were made available to early backers in March 2015. 
 
-SLICE consists of a Raspberry Pi Compute module [[website](https://www.raspberrypi.org/blog/raspberry-pi-compute-module-new-product/)] installed into a purpose-built motherboard. The technical specs are as follows [[webpage]](https://www.kickstarter.com/projects/fiveninjas/slice-a-media-player-and-more/description):
+SLICE consists of a Raspberry Pi Compute module [[website](https://www.raspberrypi.org/blog/raspberry-pi-compute-module-new-product/)] installed into a purpose-built motherboard. The technical specs are as follows [[webpage](https://www.kickstarter.com/projects/fiveninjas/slice-a-media-player-and-more/description)]:
  
 •	BCM2835 SoC (700MHz ARM11 CPU + GPU for media decoding & graphics)
 
