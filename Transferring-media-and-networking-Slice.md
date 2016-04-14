@@ -106,7 +106,7 @@ Navigate out and reboot Slice from the [Power] icon on the home page
 
 **Updating to Windows 10** 
 
-At least one user found that many of the settings shown above had been reset, so repeat or recheck them. In addition, the following registry change was needed (this helps prevent dropped or disappearing connections): [1] 
+At least one user found that many of the settings shown above had been reset, so repeat or recheck them. In addition, the following registry change was needed (this helps prevent dropped or disappearing connections). [This page](http://kodi.wiki/view/SMB/Windows#Windows_10_fix) has lots of useful information.
 
 Open the registry editor 
 
