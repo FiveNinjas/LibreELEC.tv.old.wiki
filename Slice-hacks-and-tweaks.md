@@ -8,7 +8,7 @@ Nightly - a build containing new functionality and/or updates that is being test
 
 Bloody - a newer build which may be unstable and therefore should only be installed by Kodi 'power users' - similar to Alpha. 
 
-NOTE - a log of changes/additions to the Stable build is available here: [1] 
+NOTE - a log of changes/additions to the Stable build is available [here.](https://github.com/FiveNinjas/OpenELEC.tv/wiki/SliceOS%20%28unofficial%29%20changelog) 
 
 #### How to update Slice's software
 
@@ -31,7 +31,7 @@ Select [Create system and Kodi backup]
 
 This will create a tar (zipped) file in Slice's /storage/backup folder. 
 
-The user will need to access using SSH - guide here:[2]. 
+The user will need to access using SSH - [guide here.](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Transferring%20media%20and%20networking%20Slice)
 
 Copy the tar file onto a pc or other storage device. 
 
@@ -67,9 +67,9 @@ Slice will reboot.
 
 #### How to change Slice's skin font/change the character set
 
-The default Campton font used by Slice does not include any other language character sets such as Greek or Cyrillic. At the time of writing (July 2015) it is not possible in Slice to change the font to one that does support sets, such as Arial. However, an add-on has been developed by Slice Forum member tsonix [3] which allows the font to be changed to Arial, thus allowing other character sets. 
+The default Campton font used by Slice does not include any other language character sets such as Greek or Cyrillic. At the time of writing (July 2015) it is not possible in Slice to change the font to one that does support sets, such as Arial. However, an add-on has been developed by Slice Forum member [tsonix](http://forums.fiveninjas.com/t/how-can-i-add-replace-slice-skin-fonts-workaround/553) which allows the font to be changed to Arial, thus allowing other character sets. 
 
-The zip file can be downloaded here [4]. NOTE - it contains a complete (amended) skin directory, and so is 44MB in size. 
+The zip file can be downloaded (TBA).  NOTE - it contains a complete (amended) skin directory, and so is 44MB in size. 
 
 Copy the zip file (as is) onto a usb thumb drive. 
 
@@ -93,9 +93,9 @@ Both the skin and theme can be freely changed in this menu.
 
 #### How to install a timed spin-down of the hard drive
 
-This requires the use of SSH - see Transferring media and networking guide#How to access Slice from another device. 
+This requires the use of SSH - see [this page](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Transferring%20media%20and%20networking%20Slice). 
 
-For Windows users, WinSCP [5] is strongly recommended for its ease of use. 
+For Windows users, [WinSCP](https://winscp.net/eng/download.php) is strongly recommended for its ease of use. 
 
 In WinSCP or an SSH terminal, type (NOTE the dot which indicates a hidden folder): 
 
@@ -112,7 +112,7 @@ The hdparm command does not work with all drives. It has been tested to work on 
 
 _(thanks to forum member tsonix for his work on this, and to Bleep for additional info)_ 
 
-As stated elsewhere in the wiki [6] the remote included with slice is RF rather than the more usual IR (infrared) model. However, Slice also includes an IR sensor, enabling almost any IR remote to be configured for use. 
+As stated [elsewhere in the wiki](https://github.com/FiveNinjas/OpenELEC.tv/wiki/%28Slice%29-Prep-and-install) the remote included with slice is RF rather than the more usual IR (infrared) model. However, Slice also includes an IR sensor, enabling almost any IR remote to be configured for use. 
 
 IMPORTANT - ensure that you have installed a build version dated AFTER mid-August 2015. To upgrade your build, see the procedure at the top of this page. 
 
@@ -120,7 +120,7 @@ Connection check (optional)
 
 To check that the remote will work with Slice: 
 
-SSH into Slice (info here:) [7] 
+SSH into Slice [(info here):](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Transferring%20media%20and%20networking%20Slice) 
 
 Type
 
@@ -148,7 +148,7 @@ Type
  
  `irrecord .config/lircd.conf`
 
-The [irrecord] program asks the user to begin hitting keys in an attempt to learn. If successful, the user will then be prompted to map out each key press - the list of available key commands is here [8]. 
+The [irrecord] program asks the user to begin hitting keys in an attempt to learn. If successful, the user will then be prompted to map out each key press - the list of available key commands is [here.](http://arnaud.quette.free.fr/lirc/lirc-nns.html) 
 
 NOTE - The Ninja key is KEY_CONTEXT_MENU, and the top-left Flip key is KEY_ANGLE. 
 
@@ -194,7 +194,7 @@ _(Thanks to forum member Smittytone for this section)_
 
 OPTIONAL - if the procedure shown above does not trigger the correct Kodi actions for the two special buttons (the 'Ninja' and the 'Flip' key), do the following: 
 
-SSH [9] into Slice and type: 
+[SSH](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Transferring%20media%20and%20networking%20Slice) into Slice and type: 
 
 `cd /usr/share/kodi/system`
 
@@ -226,7 +226,7 @@ Reboot Slice.
 
 **Using an existing LIRC codefile** 
 
-There is also a comprehensive database of remotes available here [10]. Rename the selected file 'lircd.conf' (without quotes) and copy using SSH into the /storage/.config folder (note the dot). 
+There is also a comprehensive database of remotes available [here.](http://lirc.sourceforge.net/remotes/) Rename the selected file 'lircd.conf' (without quotes) and copy using SSH into the /storage/.config folder (note the dot). 
 
 Reboot Slice. 
 
@@ -242,7 +242,7 @@ The 'Ninja' button is accessed by the [Guide] key on the Ultimate remote.
 
 To add more commands and incorporate the 'Flip' key, by far the easiest and most reliable method is to use the **Keymap Editor** add-on. This can be found in the official Kodi repository or here: xbmc-keymap-editor-m.. 
 
-To install add-ons, see here: [11] 
+To install add-ons, see [here.](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Installing%20addons%20and%20skins%20for%20Slice) 
 
 Keymap Editor will install as a 'program'. 
 
@@ -276,4 +276,4 @@ While there is not an option to do this in the Slice skin, enabling it in 'Confl
 
 Then switch back to the new 'Sliced' skin and the autoscroll of longer film plots will be enabled by default. 
 
-The zip file (named skin.sliced.zip) can be downloaded here [12] and loaded in the usual way. 
+The zip file (named skin.sliced.zip) can be downloaded here [TBA] and loaded in the usual way. 
