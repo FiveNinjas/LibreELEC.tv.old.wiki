@@ -51,6 +51,7 @@ Slice is fundamentally Linux-based, using OpenElec [[website](http://openelec.tv
 
 #### File types supported
 As the Ninjas themselves say: 'pretty much anything you throw at it!' [[webpage](https://www.kickstarter.com/projects/fiveninjas/slice-a-media-player-and-more?ref=nav_search)]: 
+
 **Container formats:** 
 •	3gp
 •	AAC
@@ -77,7 +78,7 @@ As the Ninjas themselves say: 'pretty much anything you throw at it!' [[webpage]
 •	WMV
 •	WTV
 
-**Video formats: **
+**Video formats:**
 •	Cinepak
 •	H.263
 •	HuffYUV
@@ -129,7 +130,7 @@ As the Ninjas themselves say: 'pretty much anything you throw at it!' [[webpage]
 •	XM
 •	YM (Atari ST)
 
-**Digital picture/image formats: **
+**Digital picture/image formats:**
 •	BMP
 •	GIF
 •	ICO
@@ -141,7 +142,7 @@ As the Ninjas themselves say: 'pretty much anything you throw at it!' [[webpage]
 •	TGA (Targa)
 •	TIFF
 
-**Subtitle formats: **
+**Subtitle formats:**
 •	AQTitle
 •	ASS/SSA
 •	CC
