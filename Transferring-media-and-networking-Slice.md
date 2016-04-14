@@ -116,8 +116,6 @@ Add the string value "IsMasterDomain" with "Yes" as the value
 
 Restart Windows 
 
-The reg file (windows10_smb.reg) is also available for download here: [2] 
-
 **Troubleshooting** 
 
 If the [Lock permissions] or [Lock preferences] screen persists and will not accept the password, create a completely new User Account and password as described in Step Two above. 
