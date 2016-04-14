@@ -113,7 +113,7 @@ Frozen (2013).3d.hsbs.mkv
 
 Avatar (2009).3d.htab.mkv (also known as .hou)
 
-Slice's main movie scraper appears not to treat 3D versions any differently from the 'normal' version. The user will therefore have to either edit the movie name (press Ninja button on the movie's name) or write an NFO file with the relevant details (see here [1]). 
+Slice's main movie scraper appears not to treat 3D versions any differently from the 'normal' version. The user will therefore have to either edit the movie name (press Ninja button on the movie's name) or write an NFO file with the relevant details ([see here](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Setting%20up%20Slice%20media%20libraries)). 
 
 The author found it useful to add the format to the movie's title name, eg. 
 Avatar 3D (htab)
@@ -122,6 +122,6 @@ This enables the user to quickly verify that Kodi is going to play the correct f
 
 **More info** 
 
-Details on Kodi's treatment of 3D can be found here [2] 
+Details on Kodi's treatment of 3D can be found [here.](http://kodi.wiki/view/3D)
 
-Details on 3D formats can be accessed here [3] 
+Details on 3D formats can be accessed [here.](http://www.practical-home-theater-guide.com/3d-tv-formats.html)
