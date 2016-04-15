@@ -50,7 +50,7 @@ The developers' website, includes a Slice shop.
 
 Contains tons of useful How-To videos for those who prefer to watch as they tweak. 
 
-**The Kodi Wiki [official site here.](http://kodi.wiki/)
+**The Kodi Wiki** [official site here.](http://kodi.wiki/)
 
 Wide-ranging wiki for all things Kodi. 
 
