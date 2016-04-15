@@ -120,7 +120,7 @@ Restart Windows
 
 If the [Lock permissions] or [Lock preferences] screen persists and will not accept the password, create a completely new User Account and password as described in Step Two above. 
 
-If the user sees [Connection Lost] or timeout messages, there is a Windows registry fix available here [3] (filename timeout fix.reg) that may work. 
+If the user sees [Connection Lost] or timeout messages, there is a Windows registry fix 'timeout fix.reg' [located here](https://www.dropbox.com/sh/beiira9k7idh2ms/AADaywvtiLOn1RxgZ7RIWqlva?dl=0) that may work. 
 
 Some users report Windows problems re SMB1 and SMB2. The registry fix 'SMB2fix.reg' [here](https://www.dropbox.com/sh/beiira9k7idh2ms/AADaywvtiLOn1RxgZ7RIWqlva?dl=0) may help. 
 
