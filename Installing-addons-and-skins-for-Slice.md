@@ -1,6 +1,6 @@
 #### How to install Add-ons
 
-This section describes how to install add-ons [(full guide here)](http://kodi.wiki/view/Add-ons) - these add functions and services not included with Slice. There are official add-ons supported by Kodi, and unofficial which are most definitely not! IMPORTANT - exercise caution before installing unofficial add-ons. These are not supported in any way and may cause issues. Many are also illegal in many countries - this wiki does not support or condone the use of such add-ons and will NOT provide information or assistance in obtaining them! 
+This section describes how to install add-ons [(official Kodi guide here)](http://kodi.wiki/view/Add-ons) - these add functions and services not included with Slice. There are official add-ons supported by Kodi, and unofficial which are most definitely not! IMPORTANT - exercise caution before installing unofficial add-ons. These are not supported in any way and may cause issues. Many are also illegal in many countries - this wiki does not support or condone the use of such add-ons and will NOT provide information or assistance in obtaining them! 
 
 Add-ons are packaged in two ways: 
 
