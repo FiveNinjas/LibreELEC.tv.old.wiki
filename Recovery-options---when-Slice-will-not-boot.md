@@ -10,7 +10,7 @@ VERY IMPORTANT - copy your backup file onto another device! The more drastic rec
 
 #### If Slice boots all the way but then hangs or has corrupted text or library
 
-SSH into Slice - see Transferring media and networking guide#How to access Slice from another device 
+SSH into Slice - see [guide here.](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Transferring%20media%20and%20networking%20Slice) 
 
 Type: 
 
@@ -74,11 +74,11 @@ If it boots up OK, you can remove the keyboard and re-insert the dongle for the 
 
 #### If Slice refuses to boot at all or shows errors immediately at startup
 
-To start the process, the user will need to convert Slice into a 'mass storage device' to access the eMMC drive. The Raspberry Pi team has published a page here which contains a Windows installer, as well as instructions if using Cygwin or Linux. 
+To start the process, the user will need to convert Slice into a 'mass storage device' to access the eMMC drive. The Raspberry Pi team has published [a page here](https://www.raspberrypi.org/documentation/hardware/computemodule/cm-emmc-flashing.md) which contains a Windows installer, as well as instructions if using Cygwin or Linux. 
 
 **Windows users** 
 
-NOTE that if running Windows 8 or 10, the OS will not allow you to install unsigned drivers. The page here gives a temporary workaround to allow the eMMC drivers to be installed. 
+NOTE that if running Windows 8 or 10, the OS will not allow you to install unsigned drivers. The [page here](http://revryl.com/2013/08/06/install-unsigned-drivers/) gives a temporary workaround to allow the eMMC drivers to be installed. 
 
 Download and run the program - this will install the eMMC drivers 
 
@@ -112,8 +112,8 @@ Select [Next]
 
 Select [Close] 
 
-
 Back out of Device Manager 
+
 In the Windows search box, type: 
 
 `RPiBoot.exe`
@@ -121,7 +121,7 @@ In the Windows search box, type:
 Run the program. After a few seconds the eMMC will pop up in Windows as a disk (USB mass storage device). 
 You will now be able to access the eMMC as an 'external' drive. Folders such as RECOVERY should be present on the disk. 
 
-Download a copy of NOOBS software from: http://updates.fiveninjas.com/slice/noobs.zip 
+Download a copy of NOOBS software [from here.](http://updates.fiveninjas.com/slice/noobs.zip)
 
 Unzip it and copy the files onto the first partition (they should overwrite the files already there) 
 
@@ -159,7 +159,7 @@ Slice should now boot up normally. NOTE - Slice will be back to its 'factory' st
 
 #### If the hard drive keeps 'disappearing'/becomes unmounted/media missing
 
-Update to the latest 'stable build' - click here [1] for instructions. 
+Update to the latest 'stable build' - [click here](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Slice%20hacks%20and%20tweaks) for instructions. 
 
 Power down Slice. 
 
@@ -175,4 +175,4 @@ ALWAYS [power down] the Slice before removing the PSU.
 
 **If the above does not work**
 
-Repartition and reformat the drive using NTFS (if Windows). See here [2] for instructions. 
+Repartition and reformat the drive using NTFS (if Windows). [See here](https://github.com/FiveNinjas/OpenELEC.tv/wiki/%28Slice%29%20prep%20and%20install) for instructions. 
