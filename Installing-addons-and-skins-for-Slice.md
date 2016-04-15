@@ -1,6 +1,6 @@
 #### How to install Add-ons
 
-This section describes how to install add-ons [1] - these add functions and services not included with Slice. There are official add-ons supported by Kodi, and unofficial which are most definitely not! IMPORTANT - exercise caution before installing unofficial add-ons. These are not supported in any way and may cause issues. Many are also illegal in many countries - this wiki does not support or condone the use of such add-ons and will NOT provide information or assistance in obtaining them! 
+This section describes how to install add-ons [(full guide here)](http://kodi.wiki/view/Add-ons) - these add functions and services not included with Slice. There are official add-ons supported by Kodi, and unofficial which are most definitely not! IMPORTANT - exercise caution before installing unofficial add-ons. These are not supported in any way and may cause issues. Many are also illegal in many countries - this wiki does not support or condone the use of such add-ons and will NOT provide information or assistance in obtaining them! 
 
 Add-ons are packaged in two ways: 
 
@@ -24,11 +24,11 @@ Picture add-ons
 
 Programs 
 
-For a good example of a single add-on, the original author recommends the TuneIn Radio plug-in [2]. 
+For a good example of a single add-on, the original author recommends the [TuneIn Radio plug-in](http://brianhornsby.com/kodi_addons/tuneinradio). 
 
-The TuneIn Radio zip file can be downloaded here [3] - plugin.audio.tuneir (600K size). 
+The TuneIn Radio zip file can be also downloaded [here](https://www.dropbox.com/sh/beiira9k7idh2ms/AADaywvtiLOn1RxgZ7RIWqlva?dl=0) - plugin.audio.tuneir (600K size). 
 
-The Genesis add-on (contains links to movies and TV shows) is available here [4] - plugin.video.genesis (12MB size). 
+The Genesis add-on (containing links to movies and TV shows) is available [here](https://www.dropbox.com/sh/beiira9k7idh2ms/AADaywvtiLOn1RxgZ7RIWqlva?dl=0) - plugin.video.genesis (12MB size). 
 
 #### How to install skins
 
