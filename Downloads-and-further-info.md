@@ -1,6 +1,6 @@
 #### Downloads/Files/Slice Skin Mods
 
-These files can all be downloaded here: [1] 
+[A Dropbox folder containing all the files is here.](https://www.dropbox.com/sh/beiira9k7idh2ms/AADaywvtiLOn1RxgZ7RIWqlva?dl=0) 
 
 **Files list (Add-ons)** 
 
