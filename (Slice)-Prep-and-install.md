@@ -116,7 +116,7 @@ A diagram of the remote buttons and functions can be found [here](http://fivenin
 
 #### How to set the date and time
 
-Go to: Setup -> XBMC Settings -> Appearance -> International 
+Go to: Setup -- XBMC Settings -- Appearance -- International 
 
 Region - set area and 12/24-hour clock. 
 
@@ -147,7 +147,7 @@ Enter your WiFi password.
 
 It is important that you name your files in a way that can be recognised by the media scrapers (online databases that compare file titles with their own listings and hopefully insert the correct information). 
 
-NOTE - Kodi ignores the initial word 'the' in titles by default. To turn off, goto: Setup -> XBMC Settings -> Appearance -> File Lists.
+NOTE - Kodi ignores the initial word 'the' in titles by default. To turn off, goto: Setup -- XBMC Settings -- Appearance -- File Lists.
  
 Suggested naming conventions include:
  
@@ -174,7 +174,7 @@ The Ninjas recommend the following folder [structure:](http://forums.fiveninjas.
 
 /TV Shows/Better Call Saul/Season 1/S01E01 <title of episode>
 
-Mini-series (such as Band of Brothers) should be organised in the same way, creating a 'Season 1' folder into which all the episodes are placed. The TVDB.com [4] gives guidance on how each TV show should be laid out. 
+Mini-series (such as Band of Brothers) should be organised in the same way, creating a 'Season 1' folder into which all the episodes are placed. [TheTVdb.com](http://thetvdb.com/) gives guidance on how each TV show should be organised. 
 
 
 **Music** 
