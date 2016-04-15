@@ -1,8 +1,8 @@
 #### Slice will not boot
 
-Follow the relevant procedure shown in Recovery options - when Slice will not boot#How to reset Slice back to 'factory' defaults 
+Follow the relevant procedure shown in the [Recovery Options section.](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Recovery%20options%20-%20when%20Slice%20will%20not%20boot)
 
-#### Slice software/Kodi/OpenElec
+#### Slice software/Kodi/OpenElec 
 
 **I can’t see many of the settings you mention.** 
 
@@ -10,21 +10,21 @@ Enable [Expert] mode in any [Setup] menu at the bottom left of screen.
 
 **Can I add/replace Slice's skin font?** 
 
-There is currently (July 2015) no method available within Slice. However, Slice Forum member tsonix has created an add-on to do this. Go to Hacks and tweaks#How to change Slice's skin font/change the character set. 
+There is currently (July 2015) no method available within Slice. However, Slice Forum member tsonix has created an add-on to do this. Go to [the Hacks and Tweaks section.](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Slice%20hacks%20and%20tweaks) 
 
 **The current font doesn't support character sets from other languages** 
 
-The question above re fonts refers. Go to Hacks and tweaks#How to change Slice's skin font/change the character set. 
+The question above re fonts refers. Go to [the Hacks and Tweaks section.](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Slice%20hacks%20and%20tweaks) 
 
 #### Hardware
 
-**Now that the Raspberry Pi 2 is out [1] when will a Compute Module 2 be available, and will it be compatible with my Slice?**
+**When will a Compute Module 3 be available, and will it be compatible with my Slice?**
 
-The Compute Module 2 is slated to be available 'before the end of 2015', and yes, FiveNinjas plan to sell a compatible version which can just be slotted into your Slice. 
+Yes, FiveNinjas plan to sell a compatible version which can just be slotted into your Slice. Its availability is unknown (written April 2016).
 
 **Where can I purchase an additional replacement PSU?** 
 
-The Slice PSU has been specially commissioned by the FiveNinjas. They have said that they will be selling it as a spare in the Shop ‘soon’ [written May 2015]. It is a fairly specialist item, being 5V and 3A. The tip diameter is 5.5mm (outer) and 2.5mm (inner). 
+The Slice PSU has been specially commissioned by the FiveNinjas. They have said that they will be selling it as a spare in the Shop, but there are no details at present (written April 2016). It is a fairly specialist item, being 5V and 3A. The tip diameter is 5.5mm (outer) and 2.5mm (inner). 
 
 **What is the point of a dual USB cable anyway?** 
 
@@ -32,7 +32,7 @@ The secondary (thinner) plug supplies extra power from your PC to the Slice driv
 
 **Can I remap the buttons on my Slice remote?** 
 
-Yes, you can! There is an official add-on which provides the ability to change button function. Click here [2] for more details. 
+Yes, you can! There is an official add-on which provides the ability to change button function. [Click here](http://kodi.wiki/view/Add-on:Keymap_Editor) for more details. 
 
 **Help! My remote has stopped working already!** 
 
@@ -64,7 +64,7 @@ From the drop-down list, select [ALSA....]
 
 **Thanks, that works but the audio is very distorted!** 
 
-The default volume level may be too high – plug in a USB keyboard and use the +/- keys to adjust. The volume can also be adjusted through the web interface – see section Transferring media and networking guide#Using a web browser. 
+The default volume level may be too high – plug in a USB keyboard and use the +/- keys to adjust. The volume can also be adjusted through the web interface – [see the Transferring Media section.](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Transferring%20media%20and%20networking%20Slice) 
 
 **The LED system is a bit feeble, and does not seem to be working properly** 
 
@@ -78,7 +78,7 @@ Select [Audio output device]
 
 Ensure that [Pi audio] is NOT selected. [Pi HDMI] and [ALSA] are the only valid options for Slice. 
 
-**The clock date and/or time are not set correctly, and keeps drifting** 
+**The clock date and/or time are not set correctly, and keep drifting** 
 
 First ensure that the region settings are correct here: 
 
@@ -88,9 +88,9 @@ Then add a Time Server as follows:
 
 Goto: Setup-- OpenElec settings -- Network-- Timeserver and insert 'pool.ntp.org' (without quotes) 
 
-If the issue persists, update to a build after mid-August 2015. See here [3] for how to do this. 
+If the issue persists, update to a build after mid-August 2015. [See here](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Slice%20hacks%20and%20tweaks) for how to do this. 
 
-If it still (!) persists, SSH [4] into Slice and access the file named 'autostart.sh'. This is located in the /storage/.config folder (note the dot). 
+If it still (!) persists, SSH [(guide here)](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Transferring-media-and-networking-Slice) into Slice and access the file named 'autostart.sh'. This is located in the /storage/.config folder (note the dot). 
 
 Delete the following lines: 
 
@@ -101,10 +101,12 @@ Delete the following lines:
 `hwclock -s`
 
 Reboot Slice. 
+
 #### Network
+
 **The WiFi connection doesn’t work** 
 
-See Prep and install guide#How to enable WiFi. 
+[See Prep and Install section](https://github.com/FiveNinjas/OpenELEC.tv/wiki/%28Slice%29-Prep-and-install) to enable WiFi. 
 
 **Slice keeps disappearing from the Network in Windows Explorer** 
 
@@ -130,7 +132,7 @@ That will keep the drive permanently visible in Windows Explorer.
 
 **Slice and/or my PC can’t see the hard drive** 
 
-You need to partition and format your drive first. See Prep and install guide#How to prepare the hard drive before installation. 
+You need to partition and format your drive first. [See Prep and Install section.](https://github.com/FiveNinjas/OpenELEC.tv/wiki/%28Slice%29-Prep-and-install) 
 
 **I have been running Slice for a while, and the drive has disappeared!** 
 
@@ -138,7 +140,7 @@ Connect the drive to your pc (Windows) using the USB cable. Now check the drive 
 
 **The hard drive is spinning 24/7, and never powers down** 
 
-This is a known issue – it is unknown when (or if) this can be resolved. This behaviour should not cause any problems. Some users report successful spindowns with the 'hdparm' function - see Hacks and tweaks#How to install a timed spin-down of the hard drive. 
+This is a known issue – it is unknown when (or if) this can be resolved. This behaviour should not cause any problems. Some users report successful spindowns with the 'hdparm' function - [see Hacks and Tweaks section](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Slice-hacks-and-tweaks) to install a timed spin-down of the hard drive. 
 
 **Can I use an SSD SATA drive in my Slice?** 
 
@@ -152,7 +154,7 @@ Check that the Slice PSU is UNPLUGGED. Connecting both the PSU and the USB cable
 
 Some of the menu text is cut off on the screen! 
 
-Work through the section Video and audio setup#How to adjust Slice's screen layout. 
+Work through [the Video and Audio Setup section.](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Slice-video-and-audio-setup) 
 
 **Playback of some video files is choppy or laggy** 
 
@@ -166,7 +168,7 @@ Restart Slice by selecting Power -- Reboot.
 
 **That helped a bit, but it's still not right...** 
 
-Select: Setup --XBMC Settings -- Videos -- Acceleration 
+Select: Setup -- XBMC Settings -- Videos -- Acceleration 
 
 Untick [Allow hardware acceleration (OMXPlayer)] 
 
@@ -176,11 +178,11 @@ A bug has been identified in OpenElec that was causing this problem. The Ninjas 
 
 **What is the correct format for naming TV shows?** 
 
-See Prep and install guide#How to name your media files. 
+[Seer Prep and Install section.](https://github.com/FiveNinjas/OpenELEC.tv/wiki/%28Slice%29-Prep-and-install) 
 
 **Subtitles appear under every film I try to play!** 
 
-To turn off subs, click OK on remote, select [Audio] (speaker icon), and untick [Enable subtitles]. 
+To turn off subs, click [OK] on remote, select [Audio] (speaker icon), and untick [Enable subtitles]. 
 
 To turn off for all movies, select [Set as default for all videos] at the bottom. 
 
@@ -188,7 +190,7 @@ To turn off for all movies, select [Set as default for all videos] at the bottom
 
 It is still illegal in many countries (including the UK and Ireland) to break a disc's copy protection; this covers the vast majority of DVD and Blu-Ray discs. In reality, no-one has, or is likely to be prosecuted for converting their own discs into another format, providing it is for their own use only. 
 
-Ripping is a two-step process, involving MakeMKV [5] and Handbrake [6]. Both are free, although MakeMKV requires the monthly renewal of a beta key - this can be found in the software's forum area in the News section. For a detailed user-friendly explanation of the process, there is a handy Lifehacker guide here [7]. 
+Ripping is a two-step process, involving [the use of MakeMKV](http://www.makemkv.com/) and [Handbrake](https://handbrake.fr/). Both are free, although MakeMKV requires the monthly renewal of a beta key - this can be found in the software's forum area in the News section. For a detailed user-friendly explanation of the process, there is a handy [Lifehacker guide here.](http://lifehacker.com/5559007/the-hassle-free-guide-to-ripping-your-blu-ray-collection) 
 
 **All the movie entries have disappeared from the Movies Library!** 
 
@@ -212,7 +214,7 @@ Click [Yes]
 
 Navigate out and then repeat the process, setting the content to [Movies]. 
 
-Clean the library of redundant files as described here: Setting up media libraries#How to clean your media libraries of deleted media 
+Clean the library of redundant files as [described in this section.](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Setting-up-Slice-media-libraries) 
 
 If this process does not work, the user can do a full delete of the database file itself: 
 
@@ -225,15 +227,16 @@ Delete the file
 Reboot Slice 
 
 Scrape Movies again as shown above. 
+
 #### Audio/Music
 
 **I am not getting 5.1 audio through my receiver when I play 5.1 movies** 
 
-See [5.1 passthrough] in Video and audio setup#How to enable AC3/DTS 5.1 audio. 
+See [5.1 passthrough] in [the Video and Audio Setup section.](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Slice-video-and-audio-setup)
 
 **I can’t hear any sound at all when I play a movie through my receiver** 
 
-Work through the section Video and audio setup#How to enable AC3/DTS 5.1 audio. 
+Work through the [Video and Audio Setup section](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Slice-video-and-audio-setup)on how to enable AC3/DTS 5.1 audio. 
 
 **I can’t hear any sound at all and a red bar has appeared at the bottom of the Slice screen** 
 
