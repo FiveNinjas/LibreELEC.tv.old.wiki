@@ -122,7 +122,7 @@ If the [Lock permissions] or [Lock preferences] screen persists and will not acc
 
 If the user sees [Connection Lost] or timeout messages, there is a Windows registry fix available here [3] (filename timeout fix.reg) that may work. 
 
-Some users report Windows problems re SMB1 and SMB2. The registry fix here [4] (filename SMB2 fix.reg) may help. 
+Some users report Windows problems re SMB1 and SMB2. The registry fix 'SMB2fix.reg' [here](https://www.dropbox.com/sh/beiira9k7idh2ms/AADaywvtiLOn1RxgZ7RIWqlva?dl=0) may help. 
 
 NOTE - to apply the registry patches, download the file and then double-click. Then press the F5 key. This will enter the changes into the registry.
  
