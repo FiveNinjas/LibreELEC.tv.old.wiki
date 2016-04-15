@@ -276,4 +276,4 @@ While there is not an option to do this in the Slice skin, enabling it in 'Confl
 
 Then switch back to the new 'Sliced' skin and the autoscroll of longer film plots will be enabled by default. 
 
-The zip file (named skin.sliced.zip) can be downloaded here [TBA] and loaded in the usual way. 
+The zip file (named skin.sliced.zip) can be downloaded [here](https://www.dropbox.com/sh/beiira9k7idh2ms/AADaywvtiLOn1RxgZ7RIWqlva?dl=0) and loaded in the usual way. 
