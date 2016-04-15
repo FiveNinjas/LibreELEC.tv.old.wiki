@@ -12,7 +12,7 @@ Click the Ninja button (top-right on remote)
 
 Select [Set content] 
 
-Select [This directory contains...] (eg. Movies) 
+Select [This directory contains] (eg. Movies) 
 
 Select [OK] 
 
