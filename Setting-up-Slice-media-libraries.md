@@ -48,7 +48,7 @@ To place a movie into an existing collection, select the film and then click the
 
 There may be a home movie which cannot be scraped, or the odd film in a user's collection that does not get scraped properly, or for which a database entry does not exist. In this case, an individual NFO file can be created to provide the missing information and art in Kodi. 
 
-NOTE: Kodi will only look at your NFO file ONCE. Any subsequent changes made to an NFO file will only be incorporated after a refresh. See this Kodi wiki article for more info. 
+NOTE: Kodi will only look at your NFO file ONCE. Any subsequent changes made to an NFO file will only be incorporated after a refresh. [See this Kodi wiki article](http://kodi.wiki/view/Video_library/Updating_or_removing_videos#Refreshing_the_library) for more info. 
 
 The NFO file is an XML file which contains the data needed. The file should be named exactly the same as the video file to which it refers, so for 'Alien.mkv' there needs to be an 'Alien.nfo' file. Two examples for the NFO data are below: the first one is a very basic example and the second is a more complicated example. 
 
@@ -176,7 +176,7 @@ This is therefore just one possible method available.
 
 `/artist/album (date)/songs + album artwork`
 
-Recommended tag editor is mp3tag [2]. It is free (donations welcome) and will edit the metadata of the most common audio formats. For more details on usage, click here [3]. 
+Recommended tag editor is [mp3Tag](http://www.mp3tag.de/en/) It is free (donations welcome) and will edit the metadata of the most common audio formats. 
 
 This author’s experiments with tagging and Kodi showed up numerous errors and omissions in Music Library. Further research seemed to indicate that as well as the [ALBUMARTIST] tag being required, the extended tag [ALBUMARTISTSORT] is also necessary. This can be added in Mp3Tag by right-clicking the song names and selecting [Extended Tags]. Then select [ALBUMARTISTSORT] from the drop-down menu. The name needs to be the same as in the [ALBUMARTIST] tag. 
 
@@ -204,14 +204,15 @@ Having all your songs properly and consistently tagged gives the user a fighting
 
 #### How to correct and standardise Artist Information
 
-You will need a program called MediaElch [4]. This is also free with no ads or restrictions (donations welcome!). 
-MediaElch creates NFO files for each artist [5]. The file takes priority over scraped data and thus is read first by Kodi. 
+You will need a program called [MediaElch.](http://www.kvibes.de/en/mediaelch/download/) This is also free with no ads or restrictions (donations welcome!). 
+
+MediaElch creates [NFO files](http://kodi.wiki/view/Nfo) for each artist. The file takes priority over scraped data and thus is read first by Kodi. 
 
 The NFO is created as an XML file and will be located in the [Artist Name] folder. MediaElch provides a much more user-friendly method of creating these files. As well as providing an artist bio, the program sources photos etc. It can all be edited and a different photo used. 
 
 Once the NFO files have been written, then in Kodi: 
 
-Select: Music -] Artists 
+Select: Music -- Artists 
 
 Select any [Artist]. 
 
@@ -248,7 +249,7 @@ Copy the following into Notepad or equivalent text editor:
 
 `</advancedsettings>`
 
-Save the file with the EXACT name ‘advancedsettings.xml’ (without quotes) in the [userdata] folder on your Slice. Kodi reads this file on bootup [6] and will then find the corrected path in your playlist. 
+Save the file with the EXACT name ‘advancedsettings.xml’ (without quotes) in the [userdata] folder on your Slice. Kodi reads [this file](http://kodi.wiki/view/AdvancedSettings.xml) on bootup and will then find the corrected path in your playlist. 
 
 #### How to add songs to an existing playlist
 
