@@ -52,4 +52,4 @@ Click right arrow on remote.
 
 Click [Get more...] to see a list from the official repository. 
 
-For more (unofficial) screensavers, download the appropriate zip file and follow the directions above in the section #How to install skins. 
+For more (unofficial) screensavers, download the appropriate zip file and follow the directions above.
