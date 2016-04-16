@@ -1,4 +1,4 @@
-#### Stable build updates/changes (UPDATED 12/12/15)
+**Stable build updates/changes (UPDATED 12/12/15)**
 
 _For debugging only:_
 
