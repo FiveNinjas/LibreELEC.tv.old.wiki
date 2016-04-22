@@ -286,6 +286,7 @@ In the Harmony database add a new device, select
 
 •	Model is Windows Media Center
 
+![](https://www.dropbox.com/sh/beiira9k7idh2ms/AADaywvtiLOn1RxgZ7RIWqlva?dl=0/harmony_screen.png)
 
 #### Modded skin allowing movie plot autoscroll and favourites option
 
