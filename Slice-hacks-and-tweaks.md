@@ -286,7 +286,7 @@ In the Harmony database add a new device, select
 
 •	Model is Windows Media Center
 
-![](http://www.dropbox.com/sh/beiira9k7idh2ms/AADaywvtiLOn1RxgZ7RIWqlva?dl=0/harmony_screen.png)
+![](https://www.dropbox.com/sh/beiira9k7idh2ms/AADaywvtiLOn1RxgZ7RIWqlva?dl=0/slicefiles/harmony_screen.png)
 
 Most buttons will work straight out of the box, though some may need configuring to get the full functionality. Look at the lircd.conf file in Notepad and use the comments to determine what IR commands to set for a button.
 
