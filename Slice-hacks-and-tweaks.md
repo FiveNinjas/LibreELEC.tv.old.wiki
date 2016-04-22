@@ -286,6 +286,8 @@ In the Harmony database add a new device, select
 
 •	Model is Windows Media Center
 
+![](http://www.dropbox.com/sh/beiira9k7idh2ms/AADaywvtiLOn1RxgZ7RIWqlva?dl=0/harmony_screen.png)
+
 Most buttons will work straight out of the box, though some may need configuring to get the full functionality. Look at the lircd.conf file in Notepad and use the comments to determine what IR commands to set for a button.
 
 An example would be the ‘ninja’ button. In the lircd.conf file, the comments show that the slice command of 'title' is mapped to the IR command of ‘#’, so setting up a button on your remote as ‘#’ will give you the flip button functionality.
