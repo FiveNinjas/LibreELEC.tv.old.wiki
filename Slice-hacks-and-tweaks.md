@@ -264,6 +264,29 @@ The user then has 5 seconds to press the key required before it times out.
 
 When complete, back out of the add-on and select [Save] 
 
+**Example Harmony Remote Setup (tested to work with Harmony 900)**
+
+Forum member F1Fanboy setup his harmony 900 remote to work with the Slice as follows:
+
+**The config file**
+
+Download lircd.conf here. This file acts as a map between the IR commands sent by the remote and the internal commands already configured in lircmap.xml.
+
+**Setting up Slice**
+
+The lircd.conf file needs to be placed in /storage/.conf/ for Slice to pick up the settings. The easiest way to do this is to place it via a shared folder over your network. Simply navigate to \\slice\ConfigFiles\ and drop the file into the folder. Reboot Slice, and it will start using the new settings. It can also be transferred using SSH.
+
+**Setting up the Harmony Remote**
+
+In the Harmony database add a new device, select
+
+•	Device drop down as computer, then Media Center PC
+
+•	Manufacturer is Microsoft
+
+•	Model is Windows Media Center
+
+
 #### Modded skin allowing movie plot autoscroll and favourites option
 
 Forum member cerebro has modded the Slice skin so that longer film descriptions will now autoscroll. He has also added a [Favourites] option to the [Power] menu. 
