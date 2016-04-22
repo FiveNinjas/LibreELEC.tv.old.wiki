@@ -266,7 +266,7 @@ When complete, back out of the add-on and select [Save]
 
 **Example Harmony Remote Setup (tested to work with Harmony 900)**
 
-Forum member F1Fanboy setup his harmony 900 remote to work with the Slice as follows:
+Forum member F1Fanboy set up his harmony 900 remote to work with Slice as follows:
 
 **The config file**
 
