@@ -1,3 +1,4 @@
+1. [Supported additional hardware](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Introduction-to-Slice#supported-additional-hardware)
 Welcome to the SLICE community. This How-To Wiki is a user-written, unofficial user guide and is not affiliated to FiveNinjas or any other developer of software or hardware used in SLICE. 
 
 Although most solutions listed here have been tested and are working at the time of writing, the authors of this Slice How-To Wiki accept no responsibility for any issues that may result. Please read the guides carefully and use them at your own risk. 
