@@ -4,7 +4,7 @@
 
 From the main menu, select [Files] 
 
-Select Volume Name of your hard drive [create an anchor](####How-to-create-movie-collections-/sets)
+Select Volume Name of your hard drive https://github.com/FiveNinjas/OpenELEC.tv/wiki/Setting-up-Slice-media-libraries#how-to-create-movie-collections-/sets
 
 Select your media folder (eg. Movies) 
 
