@@ -4,7 +4,7 @@
 
 From the main menu, select [Files] 
 
-Select Volume Name of your hard drive [create an anchor](#how-to-create-movie-collections-sets)
+Select Volume Name of your hard drive 
 
 Select your media folder (eg. Movies) 
 
@@ -165,7 +165,8 @@ Complicated/comprehensive NFO example:
   
 NOTE that the Slice path to the hard drive is: /var/media/(name of the hard drive)/Movies - the use of 'Slice-HD' is an example. 
 
-#### How to manage and tag music files
+<h1 id="INSTALL">#### How to manage and tag music files</h1>
+<p>blah blah</p>
 
 Managing music files in Kodi is problematic, mainly due to a lack of Kodi community support and inaccurate online databases. In addition, software to insert or correct ‘tags’ (data embedded into each song file) has appeared in many different formats. 
 
