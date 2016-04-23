@@ -1,8 +1,8 @@
-1. [Supported additional hardware](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Introduction-to-Slice#supported-additional-hardware)
+* [Supported additional hardware](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Introduction-to-Slice#supported-additional-hardware)
 
-2. [Internal software](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Introduction-to-Slice#internal-software)
+* [Internal software](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Introduction-to-Slice#internal-software)
 
-3. [Supported file types](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Introduction-to-Slice#supported-file-types)
+* [Supported file types](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Introduction-to-Slice#supported-file-types)
 
 Welcome to the SLICE community. This How-To Wiki is a user-written, unofficial user guide and is not affiliated to FiveNinjas or any other developer of software or hardware used in SLICE. 
 
