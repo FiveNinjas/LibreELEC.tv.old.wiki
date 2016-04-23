@@ -274,7 +274,7 @@ Download [the lircd.conf file here.](https://www.dropbox.com/sh/beiira9k7idh2ms/
 
 **Setting up Slice**
 
-The lircd.conf file needs to be placed in '//storage/.conf/' for Slice to pick up the settings. The easiest way to do this is to place it via a shared folder over your network. Simply navigate to '\\slice\ConfigFiles\' and drop the file into the folder. Reboot Slice, and it will start using the new settings. It can also be transferred using SSH.
+The lircd.conf file needs to be placed in `//storage/.conf/` for Slice to pick up the settings. The easiest way to do this is to place it via a shared folder over your network. Simply navigate to `\\slice\ConfigFiles\` and drop the file into the folder. Reboot Slice, and it will start using the new settings. It can also be transferred using SSH.
 
 **Setting up the Harmony Remote**
 
