@@ -30,7 +30,7 @@ Select [scan items to library]
 
 A progress bar will open at the bottom of the screen. 
 
-See below [1] for details of how to manage and tag music files. 
+See below for details of how to manage and tag music files. 
 
 #### How to create movie collections/sets
 
@@ -165,8 +165,7 @@ Complicated/comprehensive NFO example:
   
 NOTE that the Slice path to the hard drive is: /var/media/(name of the hard drive)/Movies - the use of 'Slice-HD' is an example. 
 
-<h1 id="INSTALL">#### How to manage and tag music files</h1>
-<p>blah blah</p>
+#### How to manage and tag music files
 
 Managing music files in Kodi is problematic, mainly due to a lack of Kodi community support and inaccurate online databases. In addition, software to insert or correct ‘tags’ (data embedded into each song file) has appeared in many different formats. 
 
