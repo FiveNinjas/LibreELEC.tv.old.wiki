@@ -32,6 +32,8 @@ A progress bar will open at the bottom of the screen.
 
 See below for details of how to manage and tag music files. 
 
+### Overview [How to import music playlists] ##
+
 #### How to create movie collections/sets
 
 To group films and their sequels together in the Movies Library, 
