@@ -4,7 +4,7 @@
 
 From the main menu, select [Files] 
 
-Select Volume Name of your hard drive 
+Select Volume Name of your hard drive [Link-name2](#How to create movie collections/sets) 
 
 Select your media folder (eg. Movies) 
 
