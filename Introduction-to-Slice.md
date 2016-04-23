@@ -46,10 +46,12 @@ SLICE consists of a Raspberry Pi Compute module [[website](https://www.raspberry
 •	USB Bluetooth adaptor
 
 #### Internal software
+
 Slice is fundamentally Linux-based, using OpenElec [[website](http://openelec.tv/)] as the base operating system, and Kodi (formerly XBMC) [[website](https://kodi.tv/)] as the media centre software. 
 
 
-#### File types supported
+#### Supported file types
+
 As the Ninjas themselves say: 'pretty much anything you throw at it!' [[webpage](https://www.kickstarter.com/projects/fiveninjas/slice-a-media-player-and-more?ref=nav_search)]: 
 
 **Container formats:** 
