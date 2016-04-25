@@ -1,12 +1,10 @@
-* [How to transfer media onto your Slice hard drive](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Transferring%20media%20and%20networking%20Slice#how-to-transfer-media-files-onto-your-slice-hard-drive
-* )
+* [How to transfer media onto your Slice hard drive](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Transferring%20media%20and%20networking%20Slice#how-to-transfer-media-files-onto-your-slice-hard-drive)
 
 * [How to set up Slice SMB network access to folders on a Windows computer](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Transferring%20media%20and%20networking%20Slice#how-to-setup-slice-smb-network-access-to-folders-on-a-windows-computer)
 
 * [How to access Slice from another device](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Transferring%20media%20and%20networking%20Slice#how-to-access-slice-from-another-device)
 
-* [Using the Kodi remote control app](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Transferring%20media%20and%20networking%20Slice#using-the-kodi-remote-control-apps
-* )
+* [Using the Kodi remote control app](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Transferring%20media%20and%20networking%20Slice#using-the-kodi-remote-control-apps)
 
 * [Using SSH (Secure Shell)](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Transferring%20media%20and%20networking%20Slice#using-ssh-secure-shell)
 
