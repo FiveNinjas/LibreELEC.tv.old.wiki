@@ -1,18 +1,18 @@
-1. [How to transfer media onto your Slice hard drive](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Transferring%20media%20and%20networking%20Slice#how-to-transfer-media-files-onto-your-slice-hard-drive
-1. )
+* [How to transfer media onto your Slice hard drive](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Transferring%20media%20and%20networking%20Slice#how-to-transfer-media-files-onto-your-slice-hard-drive
+* )
 
-1. [How to set up Slice SMB network access to folders on a Windows computer](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Transferring%20media%20and%20networking%20Slice#how-to-setup-slice-smb-network-access-to-folders-on-a-windows-computer)
+* [How to set up Slice SMB network access to folders on a Windows computer](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Transferring%20media%20and%20networking%20Slice#how-to-setup-slice-smb-network-access-to-folders-on-a-windows-computer)
 
-1. [How to access Slice from another device](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Transferring%20media%20and%20networking%20Slice#how-to-access-slice-from-another-device)
+* [How to access Slice from another device](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Transferring%20media%20and%20networking%20Slice#how-to-access-slice-from-another-device)
 
-1. [Using the Kodi remote control app](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Transferring%20media%20and%20networking%20Slice#using-the-kodi-remote-control-apps
-1. )
+* [Using the Kodi remote control app](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Transferring%20media%20and%20networking%20Slice#using-the-kodi-remote-control-apps
+* )
 
-1. [Using SSH (Secure Shell)](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Transferring%20media%20and%20networking%20Slice#using-ssh-secure-shell)
+* [Using SSH (Secure Shell)](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Transferring%20media%20and%20networking%20Slice#using-ssh-secure-shell)
 
-1. [How to access Slice using AirPlay](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Transferring%20media%20and%20networking%20Slice#how-to-access-slice-using-airplay-from-an-iphone-or-ipad)
+* [How to access Slice using AirPlay](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Transferring%20media%20and%20networking%20Slice#how-to-access-slice-using-airplay-from-an-iphone-or-ipad)
 
-1. [How to play Slice and/or server media on an iPhone or iPad](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Transferring%20media%20and%20networking%20Slice#how-to-play-slice-andor-server-media-on-iphone-or-ipad)
+* [How to play Slice and/or server media on an iPhone or iPad](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Transferring%20media%20and%20networking%20Slice#how-to-play-slice-andor-server-media-on-iphone-or-ipad)
 
 #### How to transfer media files onto your Slice hard drive
 
