@@ -1,3 +1,16 @@
+* [How to prepare the hard drive before installation](https://github.com/FiveNinjas/OpenELEC.tv/wiki/%28Slice%29%20prep%20and%20install#how-to-prepare-the-hard-drive-before-installation)
+
+* [How to install a hard drive into Slice](https://github.com/FiveNinjas/OpenELEC.tv/wiki/%28Slice%29%20prep%20and%20install#how-to-install-a-hard-drive-into-slice)
+
+* [Remote control functions](https://github.com/FiveNinjas/OpenELEC.tv/wiki/%28Slice%29%20prep%20and%20install#remote-control-functions)
+
+* [How to set the date and time](https://github.com/FiveNinjas/OpenELEC.tv/wiki/%28Slice%29%20prep%20and%20install#how-to-set-the-date-and-time)
+
+* [How to enable wifi](https://github.com/FiveNinjas/OpenELEC.tv/wiki/%28Slice%29%20prep%20and%20install#how-to-enable-wifi)
+
+* [How to name your media files](https://github.com/FiveNinjas/OpenELEC.tv/wiki/%28Slice%29%20prep%20and%20install#how-to-name-your-media-files)
+
+
 **Before you start!**
 
 **Many of the functions set out below require the user to put the Slice menus into Expert mode. To do this, select [Expert] in any <Setup> menu at the bottom left of the screen.**
