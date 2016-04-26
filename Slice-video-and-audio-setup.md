@@ -2,7 +2,7 @@
 
 * [How to install subtitles](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Slice%20video%20and%20audio%20setup#how-to-install-subtitles)
 
-* [How to enable 5.1 AC and DTS audio](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Slice%20video%20and%20audio%20setup#how-to-enable-ac3dts-51-audio)
+* [How to enable 5.1 AC3 and DTS audio](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Slice%20video%20and%20audio%20setup#how-to-enable-ac3dts-51-audio)
 
 * [How to enable AAC 5.1 audio](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Slice%20video%20and%20audio%20setup#how-to-enable-aac-51-audio)
 
