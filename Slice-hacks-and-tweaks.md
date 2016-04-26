@@ -1,3 +1,19 @@
+* [The different versions of SliceOS](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Slice%20hacks%20and%20tweaks#the-different-versionsbuilds-of-slices-software)
+
+* [How to update the SliceOS](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Slice%20hacks%20and%20tweaks#how-to-update-slices-software)
+
+* [NOOBS update procedure](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Slice%20hacks%20and%20tweaks#noobs-new-out-of-the-box-software-update-procedure)
+
+* [SliceOS update procedure](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Slice%20hacks%20and%20tweaks#slice-os-update-procedure-or-to-install-different-os-build)
+
+* [How to change character set](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Slice%20hacks%20and%20tweaks#how-to-change-slices-skin-fontchange-the-character-set)
+
+* [How to install drive spindown](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Slice%20hacks%20and%20tweaks#how-to-install-a-timed-spin-down-of-the-hard-drive)
+
+* [How to configure an IR remote](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Slice%20hacks%20and%20tweaks#how-to-configure-an-ir-remote-to-control-slice)
+
+* [Skin mod for movie plot autoscroll](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Slice%20hacks%20and%20tweaks#modded-skin-allowing-movie-plot-autoscroll-and-favourites-option)
+
 #### The different versions/builds of Slice's software
 
 The FiveNinjas have evolved three types of 'build'. These contain all the software (OS) needed to run Slice, including the latest stable builds of OpenELEC and Kodi: 
