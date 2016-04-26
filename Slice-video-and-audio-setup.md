@@ -1,3 +1,14 @@
+* [How to adjust screen layout](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Slice%20video%20and%20audio%20setup#how-to-adjust-slices-screen-layout)
+
+* [How to install subtitles](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Slice%20video%20and%20audio%20setup#how-to-install-subtitles)
+
+* [How to enable 5.1 AC and DTS audio](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Slice%20video%20and%20audio%20setup#how-to-enable-ac3dts-51-audio)
+
+* [How to enable AAC 5.1 audio](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Slice%20video%20and%20audio%20setup#how-to-enable-aac-51-audio)
+
+* [How to play and organise 3D movies](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Slice%20video%20and%20audio%20setup#how-to-play-and-organise-3d-movies)
+
+
 #### How to adjust Slice's screen layout
 
 If the Slice/Kodi text does not fit properly within the screen, then:
