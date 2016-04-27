@@ -1,3 +1,13 @@
+* [How to recover from booting system with hung function(s)](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Recovery%20options%20-%20when%20Slice%20will%20not%20boot#to-reset-a-system-that-boots-ok-but-functions-hang-eg-network)
+
+* [How to recover from booting system with corrupt library or text](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Recovery%20options%20-%20when%20Slice%20will%20not%20boot#to-reset-a-system-that-boots-ok-but-functions-hang-eg-network)
+
+* [If Slice boots until Slice or Kodi screen](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Recovery%20options%20-%20when%20Slice%20will%20not%20boot#if-slice-boots-to-the-slice-or-kodi-screen-and-then-hangs-or-halts-with-errors-or-boot-results-in-a-flashing-kodi-logo)
+
+* [If Slice does not boot or shows errors at startup](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Recovery%20options%20-%20when%20Slice%20will%20not%20boot#if-slice-refuses-to-boot-at-all-or-shows-errors-immediately-at-startup)
+
+* [If hard drive 'disappears'](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Recovery%20options%20-%20when%20Slice%20will%20not%20boot#if-the-hard-drive-keeps-disappearingbecomes-unmountedmedia-missing)
+
 ####To reset a system that boots OK but function(s) hang (eg. network)
 
 Goto: Setup -- OpenElec settings -- System -- Reset System Settings to defaults (Soft Boot) 
