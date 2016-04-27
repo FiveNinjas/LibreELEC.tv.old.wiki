@@ -32,8 +32,6 @@ File updated: 11/11/15. Includes all the Slice skins, plus:
 
 RollingThunder (thanks to forum member Oranad)
 
-![NN](https://github.com/ninyule/images/rolling_wiki.jpg)
-
 #### Sources of further information
 
 **The Slice User Forum** [is here.](http://forums.fiveninjas.com/) 
