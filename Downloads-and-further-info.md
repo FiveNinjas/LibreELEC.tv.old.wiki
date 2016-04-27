@@ -1,3 +1,7 @@
+* [Downloads](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Downloads%20and%20further%20info#downloadsfilesslice-skin-mods)
+
+* [Further information sources](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Downloads%20and%20further%20info#sources-of-further-information)
+
 #### Downloads/Files/Slice Skin Mods
 
 [A Dropbox folder containing all the files is here.](https://www.dropbox.com/sh/beiira9k7idh2ms/AADaywvtiLOn1RxgZ7RIWqlva?dl=0) 
