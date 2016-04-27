@@ -1,3 +1,20 @@
+* [Slice will not boot](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Troubleshooting%20and%20FAQ#slice-will-not-boot)
+
+* [Slice software](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Troubleshooting%20and%20FAQ#slice-softwarekodiopenelec)
+
+* [Slice hardware](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Troubleshooting%20and%20FAQ#slice-hardware)
+
+* [Network](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Troubleshooting%20and%20FAQ#network)
+
+* [Hard drive](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Troubleshooting%20and%20FAQ#hard-drive)
+
+* [Video/Movies/TV](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Troubleshooting%20and%20FAQ#videomoviestv)
+
+* [Audio and Music](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Troubleshooting%20and%20FAQ#audiomusic)
+
+* [Windows issues](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Troubleshooting%20and%20FAQ#windows-issues)
+
+
 #### Slice will not boot
 
 Follow the relevant procedure shown in the [Recovery Options section.](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Recovery%20options%20-%20when%20Slice%20will%20not%20boot)
@@ -16,7 +33,7 @@ There is currently (July 2015) no method available within Slice. However, Slice 
 
 The question above re fonts refers. Go to [the Hacks and Tweaks section.](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Slice%20hacks%20and%20tweaks) 
 
-#### Hardware
+#### Slice hardware
 
 **When will a Compute Module 3 be available, and will it be compatible with my Slice?**
 
