@@ -30,7 +30,7 @@ The Slice skin has been modded to add extra user-created skins. Filename: _skin.
 
 File updated: 11/11/15. Includes all the Slice skins, plus: 
 
-RollingThunder (thanks to forum member Oranad)
+RollingThunder - _(thanks to forum member Oranad)_
 
 ![Rolling Thunder](https://github.com/ninyule/images/blob/master/rolling_wiki.jpg)
 
