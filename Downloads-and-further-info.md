@@ -32,7 +32,7 @@ File updated: 11/11/15. Includes all the Slice skins, plus:
 
 RollingThunder (thanks to forum member Oranad)
 
-[Rolling Thunder](https://github.com/ninyule/images/rolling_wiki.jpg)
+![Rolling Thunder](https://github.com/ninyule/images/rolling_wiki.jpg)
 
 #### Sources of further information
 
