@@ -1,3 +1,19 @@
+* [How to organise libraries](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Setting%20up%20Slice%20media%20libraries#how-to-set-slice-to-organise-media-files-into-libraries)
+
+* [How to create movie collections](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Setting%20up%20Slice%20media%20libraries#how-to-create-movie-collectionssets)
+
+* [How to create custom info](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Setting%20up%20Slice%20media%20libraries#how-to-create-info-for-custom-or-unscrapedincorrectly-tagged-movies)
+
+* [How to tag music files](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Setting%20up%20Slice%20media%20libraries#how-to-manage-and-tag-music-files)
+
+* [How to correct artist info](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Setting%20up%20Slice%20media%20libraries#how-to-correct-and-standardise-artist-information)
+
+* [How to import music playlists](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Setting%20up%20Slice%20media%20libraries#how-to-import-music-playlists)
+
+* [How to add songs to playlist](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Setting%20up%20Slice%20media%20libraries#how-to-add-songs-to-an-existing-playlist)
+
+* [How to clean libraries](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Setting%20up%20Slice%20media%20libraries#how-to-clean-your-media-libraries-of-deleted-media)
+
 #### How to set Slice to organise media files into libraries
 
 **Movies and TV Shows** 
