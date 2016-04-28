@@ -1,3 +1,7 @@
+![](https://github.com/ninyule/images/blob/master/Library_448.png)
+
+<br>
+
 * [How to organise libraries](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Setting%20up%20Slice%20media%20libraries#how-to-set-slice-to-organise-media-files-into-libraries)
 
 * [How to create movie collections](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Setting%20up%20Slice%20media%20libraries#how-to-create-movie-collectionssets)
