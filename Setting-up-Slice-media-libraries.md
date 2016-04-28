@@ -18,6 +18,8 @@
 
 * [How to clean libraries](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Setting%20up%20Slice%20media%20libraries#how-to-clean-your-media-libraries-of-deleted-media)
 
+<br>
+
 #### How to set Slice to organise media files into libraries
 
 **Movies and TV Shows** 
