@@ -1,3 +1,7 @@
+![](https://github.com/ninyule/images/blob/master/Hacks_448.png)
+
+<br>
+
 * [The different versions of SliceOS](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Slice%20hacks%20and%20tweaks#the-different-versionsbuilds-of-slices-software)
 
 * [How to update the SliceOS](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Slice%20hacks%20and%20tweaks#how-to-update-slices-software)
@@ -13,6 +17,8 @@
 * [How to configure an IR remote](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Slice%20hacks%20and%20tweaks#how-to-configure-an-ir-remote-to-control-slice)
 
 * [Skin mod for movie plot autoscroll](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Slice%20hacks%20and%20tweaks#modded-skin-allowing-movie-plot-autoscroll-and-favourites-option)
+
+<br>
 
 #### The different versions/builds of Slice's software
 
