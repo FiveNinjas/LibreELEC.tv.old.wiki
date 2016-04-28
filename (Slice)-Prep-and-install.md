@@ -1,6 +1,7 @@
 ![](https://github.com/ninyule/images/blob/master/Install_448.png)
 
-
+<br>
+<br>
 
 * [How to prepare the hard drive before installation](https://github.com/FiveNinjas/OpenELEC.tv/wiki/%28Slice%29%20prep%20and%20install#how-to-prepare-the-hard-drive-before-installation)
 
