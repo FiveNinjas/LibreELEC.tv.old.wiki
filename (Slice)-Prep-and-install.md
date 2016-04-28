@@ -14,6 +14,7 @@
 
 * [How to name your media files](https://github.com/FiveNinjas/OpenELEC.tv/wiki/%28Slice%29%20prep%20and%20install#how-to-name-your-media-files)
 
+<br>
 
 **Before you start!**
 
