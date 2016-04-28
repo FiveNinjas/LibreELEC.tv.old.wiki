@@ -1,3 +1,5 @@
+![](https://github.com/ninyule/images/blob/master/slice_box.jpg)
+
 **Welcome to the Slice/OpenELEC wiki!**
 
 * [Introduction to Slice](wiki/Introduction to Slice)
