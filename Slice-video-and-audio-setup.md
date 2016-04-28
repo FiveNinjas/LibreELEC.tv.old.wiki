@@ -1,3 +1,7 @@
+![](https://github.com/ninyule/images/blob/master/Video_448.png)
+
+<br>
+
 * [How to adjust screen layout](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Slice%20video%20and%20audio%20setup#how-to-adjust-slices-screen-layout)
 
 * [How to install subtitles](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Slice%20video%20and%20audio%20setup#how-to-install-subtitles)
@@ -8,6 +12,7 @@
 
 * [How to play and organise 3D movies](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Slice%20video%20and%20audio%20setup#how-to-play-and-organise-3d-movies)
 
+<br>
 
 #### How to adjust Slice's screen layout
 
