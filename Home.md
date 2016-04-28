@@ -15,3 +15,5 @@
 * [SliceOS (unofficial) changelog](wiki/SliceOS (unofficial) changelog)
 * [Manual Installation of OS](wiki/Manual Installation of OS)
 * [How to compile with custom XBMC branch](wiki/How to compile-with-custom-XBMC-branch)
+
+![](https://github.com/ninyule/images/blob/master/slice_stuff_pic.jpg)
