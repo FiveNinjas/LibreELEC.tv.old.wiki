@@ -1,3 +1,7 @@
+![](https://github.com/ninyule/images/blob/master/Network_448.png)
+
+<br>
+
 * [How to transfer media onto your Slice hard drive](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Transferring%20media%20and%20networking%20Slice#how-to-transfer-media-files-onto-your-slice-hard-drive)
 
 * [How to set up Slice SMB network access to folders on a Windows computer](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Transferring%20media%20and%20networking%20Slice#how-to-setup-slice-smb-network-access-to-folders-on-a-windows-computer)
@@ -11,6 +15,8 @@
 * [How to access Slice using AirPlay](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Transferring%20media%20and%20networking%20Slice#how-to-access-slice-using-airplay-from-an-iphone-or-ipad)
 
 * [How to play Slice and/or server media on an iPhone or iPad](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Transferring%20media%20and%20networking%20Slice#how-to-play-slice-andor-server-media-on-iphone-or-ipad)
+
+<br>
 
 #### How to transfer media files onto your Slice hard drive
 
