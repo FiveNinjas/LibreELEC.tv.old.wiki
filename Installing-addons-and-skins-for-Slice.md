@@ -1,8 +1,14 @@
+![](https://github.com/ninyule/images/blob/master/Addons_200.png)
+
+<br>
+
 * [How to install add-ons](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Installing%20addons%20and%20skins%20for%20Slice#how-to-install-add-ons)
 
 * [How to install skins](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Installing%20addons%20and%20skins%20for%20Slice#how-to-install-skins)
 
 * [How to install screensavers](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Installing%20addons%20and%20skins%20for%20Slice#how-to-install-screensavers)
+
+<br>
 
 #### How to install Add-ons
 
