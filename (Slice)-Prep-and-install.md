@@ -124,6 +124,8 @@ The remote has the bare minimum of buttons to minimise confusion. It also uses R
 **Remote buttons**
 
 Top left – "Flip" button to switch between menus and playback screen.
+
+![](https://github.com/ninyule/images/blob/master/Flip_448.png)
  
 Top right – "Ninja" button (in Kodi it’s the ‘context’ button) to bring up extra context menus and options.
 
