@@ -92,6 +92,8 @@ Select [Partition]
 
 #### How to install a hard drive into Slice
 
+![](https://github.com/ninyule/images/blob/master/hdd_install_400.jpg)
+
 To install the hard drive into Slice, do the following - you will need an Allen key (supplied) and a Phillips screwdriver (not supplied). 
 
 1. Unscrew the four screws on the bottom of the case with the Allen key. 
