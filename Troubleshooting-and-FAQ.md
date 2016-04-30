@@ -1,3 +1,7 @@
+![](https://github.com/ninyule/images/blob/master/Faq_200.png)
+
+<br>
+
 * [Slice will not boot](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Troubleshooting%20and%20FAQ#slice-will-not-boot)
 
 * [Slice software](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Troubleshooting%20and%20FAQ#slice-softwarekodiopenelec)
@@ -14,6 +18,7 @@
 
 * [Windows issues](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Troubleshooting%20and%20FAQ#windows-issues)
 
+<br>
 
 #### Slice will not boot
 
