@@ -127,6 +127,8 @@ Top left – "Flip" button to switch between menus and playback screen.
  
 Top right – "Ninja" button (in Kodi it’s the ‘context’ button) to bring up extra context menus and options.
 
+![](https://github.com/ninyule/images/blob/master/Ninja_448.png)
+
 All other buttons are self-explanatory, but note that the Navigate Left and Right buttons are used within Slice libraries to bring up extra functions (Left) and quick scroll by page (Right).
 
 A diagram of the remote buttons and functions can be found [here](http://fiveninjas.com/help/slice/remote/). 
