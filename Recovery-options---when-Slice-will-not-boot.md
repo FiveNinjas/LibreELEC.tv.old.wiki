@@ -1,3 +1,7 @@
+![](https://github.com/ninyule/images/blob/master/Recovery02_200.png)
+
+<br>
+
 * [How to recover from booting system with hung function(s)](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Recovery%20options%20-%20when%20Slice%20will%20not%20boot#to-reset-a-system-that-boots-ok-but-functions-hang-eg-network)
 
 * [How to recover from booting system with corrupt library or text](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Recovery%20options%20-%20when%20Slice%20will%20not%20boot#to-reset-a-system-that-boots-ok-but-functions-hang-eg-network)
@@ -7,6 +11,8 @@
 * [If Slice does not boot or shows errors at startup](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Recovery%20options%20-%20when%20Slice%20will%20not%20boot#if-slice-refuses-to-boot-at-all-or-shows-errors-immediately-at-startup)
 
 * [If hard drive 'disappears'](https://github.com/FiveNinjas/OpenELEC.tv/wiki/Recovery%20options%20-%20when%20Slice%20will%20not%20boot#if-the-hard-drive-keeps-disappearingbecomes-unmountedmedia-missing)
+
+<br>
 
 ####To reset a system that boots OK but function(s) hang (eg. network)
 
