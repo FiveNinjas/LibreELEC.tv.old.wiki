@@ -1,4 +1,4 @@
-![](https://github.com/ninyule/images/blob/master/Video_448.png)
+![](https://github.com/ninyule/images/blob/master/Video_200.png)
 
 <br>
 
