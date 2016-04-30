@@ -92,7 +92,7 @@ Select [Partition]
 
 #### How to install a hard drive into Slice
 
-![](https://github.com/ninyule/images/blob/master/daenerys_wiki.jpg)
+![](https://github.com/ninyule/images/blob/master/hdd_install_400.png)
 
 To install the hard drive into Slice, do the following - you will need an Allen key (supplied) and a Phillips screwdriver (not supplied). 
 
