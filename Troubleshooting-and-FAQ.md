@@ -60,6 +60,10 @@ Yes, you can! There is an official add-on which provides the ability to change b
 
 Check that the battery has not expired – some users have already discovered that the battery is flat after a long journey squashed in a suitcase! The battery is a standard CR2032 coin type. 
 
+If replacing the battery does not work, remove and replace it several times (possible reset issue).
+
+Forum member _Choccer118_ has also had success by pressing and holding the top-left button for 3 seconds.
+
 **My TV remote is interfering with the Slice controls** 
 
 A fix is being worked on (Nov 2015) - in the meantime the IR can be disabled by using SSH and typing: 
