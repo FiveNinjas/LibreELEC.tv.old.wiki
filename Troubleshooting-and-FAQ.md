@@ -66,9 +66,7 @@ Forum member _Choccer118_ has also had success by pressing and holding the top-l
 
 **My TV remote is interfering with the Slice controls** 
 
-A fix is being worked on (Nov 2015) - in the meantime the IR can be disabled by using SSH and typing: 
-
-`killall lircd`
+Go to: Setup -- OpenELEC settings -- System -- disable IR 
 
 **Slice freezes or shuts off when the TV is switched off** 
 
