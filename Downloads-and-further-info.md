@@ -16,13 +16,11 @@
 
 1. TuneIn Radio plug-in (internet radio stations). Filename: _plugin.audio.tuneir..._ 
 
-2. Genesis plug-in (movies, tv shows). Filename: _plugin.video.genesis._ 
+2. BBC iPlayer plug-in, recommended by forum member Bleep. Will only work in the UK. File name: _iPlayer-v2.7.1.zip_ 
 
-3. BBC iPlayer plug-in, recommended by forum member Bleep. Will only work in the UK. File name: _iPlayer-v2.7.1.zip_ 
+3. Keymap Editor, programs any IR remote quickly and easily. Filename: _xbmc-keymap-editor-m..._
 
-4. Keymap Editor, programs any IR remote quickly and easily. Filename: _xbmc-keymap-editor-m..._
-
-5. Backup - this add-on automates the Kodi backup settings process, allowing scheduling, remote locations, etc. Filename: _xbmcbackup-master.zip_ 
+4. Backup - this add-on automates the Kodi backup settings process, allowing scheduling, remote locations, etc. Filename: _xbmcbackup-master.zip_ 
 
 **Files list (Modded Slice skins)** 
 
